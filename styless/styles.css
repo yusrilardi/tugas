@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.form-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #f6f9fc;
+    border-radius: 5px;
+}
+
+button {
+    grid-column: span 2;
+    padding: 10px;
+    background-color:#312ecc ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #312ecc;
+}
+
+.tabel-payroll {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabel-payroll th {
+    background: #312ecc;
+    color: white;
+    padding: 10px;
+}
+
+.tabel-payroll td {
+    padding: 10px;
+    border: 1px solid #d5dce3;
+}
+
+.tabel-payroll tr:nth-child(even) {
+    background: #f6f9fc;
+}
+
+.total-row {
+    background: #312ecc !important;
+    color: white;
+    font-size: 17px;
+}
